@@ -1,0 +1,14 @@
+
+    // draw bird (simple circle with eye)
+    ctx.save();
+    ctx.translate(bird.x, bird.y);
+    ctx.rotate(bird.rot);
+    // body
+    ctx.fillStyle = '#ffdd55';
+    ctx.beginPath();
+    ctx.ellipse(0, 0, bird.w/2, bird.h/2, 0, 0, Math.PI*2);
+    ctx.fill();
+    // wing
+    ctx.fillStyle = '#f0b400';
+    ctx.beginPath();
+    ctx.ellipse(-4, 0, 8, 4, -0.5, 0, Math.PI*2)
